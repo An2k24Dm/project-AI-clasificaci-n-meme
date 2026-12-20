@@ -1,0 +1,9 @@
+# Datos y resultados privados
+/data/
+/resultados/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+kaggle.json
