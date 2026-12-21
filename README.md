@@ -1,9 +1,7 @@
 # Clasificación multimodal de memes
 
-[Notebook de la Fase 1](01_hateful_memes_fase_1.ipynb) · [Hateful Memes Challenge](https://ai.meta.com/tools/hatefulmemes/)
+[Notebook de la Fase 1](01_hateful_memes_fase_1.ipynb) · [Memotion 7k en Kaggle](https://www.kaggle.com/datasets/williamscott701/memotion-dataset-7k) · [Artículo de SemEval 2020](https://aclanthology.org/2020.semeval-1.99/)
 
-Ejecuta las celdas en orden desde la raíz del proyecto o ajusta `RAIZ` en Google Colab. Se necesitan `data/train.jsonl` y las imágenes de `data/img/`.
+Ejecuta el notebook desde la raíz del proyecto o ajusta `RAIZ` en Google Colab. La carpeta `data/memotion_dataset_7k/` debe contener `labels.xlsx` e `images/`. La lectura del Excel utiliza `openpyxl`.
 
-La distribución y la gráfica se muestran en el notebook. La división exploratoria 70/15/15 reutiliza `train.csv`, `val.csv` y `test.csv` en `resultados/hateful_memes/fase_1/exploracion_binaria/`. Si faltan los tres, se generan a partir del índice. Conserva los CSV para repetir la misma asignación.
-
-**Pendiente de aprobación.** Hateful Memes solo identifica discurso de odio. El cuaderno propone [Memotion Analysis](https://aclanthology.org/2020.semeval-1.99/) para el objetivo de clasificar memes como Ofensivo, Sarcástico o Positivo.
+Se seleccionan los memes con un único atributo activo entre Ofensivo, Sarcástico y Positivo. El notebook muestra la distribución y guarda la división estratificada 70/15/15 en `resultados/train.csv`, `resultados/val.csv` y `resultados/test.csv`. Cada fila contiene `image_name` y `clase`.
