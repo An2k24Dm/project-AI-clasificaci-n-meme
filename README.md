@@ -23,3 +23,9 @@ El notebook lee únicamente el texto de `resultados/ocr.csv`. DistilBERT en ingl
 ## [Fase 4 · Fusión multimodal](04_fusion_multimodal.ipynb)
 
 Ejecuta el notebook con la misma `RAIZ`, las tres particiones y los dos archivos de embeddings. La MLP recibe 2.816 características por meme. El notebook guarda el modelo con mayor F1 macro de validación en `resultados/mejor_mlp.pt` y muestra las métricas de prueba.
+
+## [Fase 5 · El duelo de arquitecturas](05_duelo_arquitecturas.ipynb)
+
+Ejecuta el notebook con la misma `RAIZ` y, preferiblemente, una GPU. Compara Qwen3-VL-2B-Instruct en modo zero-shot con `mejor_mlp.pt` en los 200 memes de `resultados/test.csv`. Necesita las imágenes de Memotion y los dos archivos de embeddings. La primera ejecución descarga los pesos de Qwen (unos 4,26 GB).
+
+`resultados/predicciones_vlm.csv` guarda la respuesta original, las etiquetas y las tres puntuaciones por imagen. Las métricas, las matrices de confusión y las conclusiones quedan en el notebook.
