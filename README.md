@@ -1,3 +1,8 @@
+# Informe del proyecto
+
+https://drive.google.com/file/d/1UW6VVcLyztGHWYTlJg2YijH-ycytC6v-/view?usp=sharing
+
+
 # Clasificación multimodal de memes
 
 [Notebook de la Fase 1](01_exploracion_datos.ipynb) · [Memotion 7k en Kaggle](https://www.kaggle.com/datasets/williamscott701/memotion-dataset-7k) · [Artículo de SemEval 2020](https://aclanthology.org/2020.semeval-1.99/)
